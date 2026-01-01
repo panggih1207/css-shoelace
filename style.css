@@ -1,0 +1,33 @@
+body{
+    background-color: white;
+    
+}
+
+
+
+
+button {
+
+    background-color: transparent;
+    font-size: 20px;
+    color: grey;
+    padding: 2rem;
+    margin-top: 2rem;
+    border: 1px solid grey;
+    border-radius: 35px;
+    cursor: pointer;
+    transition: background-color 0.2s ease; 
+    
+}
+
+button:hover {
+    background-color: lightgrey; 
+    color: white;
+    
+}
+
+button:active{
+    background-color: darkgray; 
+    color: white;
+    border: 2px solid darkgray;
+}

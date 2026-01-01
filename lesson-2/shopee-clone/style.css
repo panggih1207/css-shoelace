@@ -1,0 +1,206 @@
+/* General Body Styles */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+.header {
+    background-color: #EE4D2D;
+    color: white;
+    padding-bottom: 10px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    padding: 5px 0;
+}
+
+.header-top-links a, .header-top-user a {
+    margin: 0 8px;
+    color: white;
+}
+
+.header-top-links a:hover, .header-top-user a:hover {
+    opacity: 0.8;
+}
+
+.header-top-links span {
+    margin-right: 8px;
+}
+
+.header-top-user .signup {
+    font-weight: bold;
+}
+
+.header-top-user .login {
+    background-color: white;
+    color: #EE4D2D;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+.header-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.shopee-logo {
+    height: 40px;
+    width: 40px;
+    margin-right: 8px;
+}
+
+.logo-text {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.search-bar {
+    flex-grow: 1;
+    display: flex;
+    margin: 0 40px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid white;
+    border-radius: 3px 0 0 3px;
+    font-size: 16px;
+}
+
+.search-bar button {
+    background-color: white;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    border-radius: 0 3px 3px 0;
+}
+
+.search-bar button i {
+    color: #EE4D2D;
+    font-size: 18px;
+}
+
+.cart a {
+    color: white;
+}
+
+/* Main Content */
+.main-content {
+    padding: 20px 0;
+}
+
+.hero-placeholder {
+    height: 300px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.categories h2, .products h2, .category-section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #555;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    text-align: center;
+    width: 100%; /* Ensure it takes full width */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+    text-align: center;
+}
+
+.category-item {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    height: 200px;
+    background-color: #e0e0e0;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-name {
+    font-size: 16px;
+    margin: 0 0 10px 0;
+    min-height: 40px; /* To align cards */
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #EE4D2D;
+    margin: 0;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+.category-section {
+    margin-top: 30px; /* Add some space between category sections */
+}
+
+

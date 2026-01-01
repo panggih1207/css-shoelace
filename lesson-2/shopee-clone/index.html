@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="header-top-links">
+                    <a href="#">Seller Centre</a>
+                    <a href="#">Mulai Jual</a>
+                    <a href="#">Download</a>
+                    <span>Ikuti kami di</span>
+                    <a href="#" aria-label="Ikuti kami di Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Ikuti kami di Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="header-top-user">
+                    <a href="#">Notifikasi</a>
+                    <a href="#">Bantuan</a>
+                    <a href="#">Bahasa Indonesia</a>
+                    <a href="#" class="signup">Daftar</a>
+                    <a href="#" class="login">Log In</a>
+                </div>
+            </div>
+            <div class="header-main">
+                <div class="logo">
+                    <a href="/">
+                        <svg class="shopee-logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M8 1a3 3 0 0 0-3 3v1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1V4a3 3 0 0 0-3-3H8Zm10 6H6v12h12V7ZM8 3h8a1 1 0 0 1 1 1v1H7V4a1 1 0 0 1 1-1Z" fill="white"/>
+                            <path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" fill="white"/>
+                        </svg>
+                        <span class="logo-text">Shopee</span>
+                    </a>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Cari produk, merek, dan toko">
+                    <button aria-label="Cari"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="cart">
+                    <a href="#" aria-label="Keranjang Belanja"><i class="fas fa-shopping-cart fa-2x"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="hero">
+                <!-- Placeholder for hero banner/carousel -->
+                <div class="hero-placeholder"></div>
+            </section>
+
+            <section class="categories">
+                <h2>Kategori</h2>
+                <div class="category-grid">
+                    <a href="#elektronik" class="category-item"><p>Elektronik</p></a>
+                    <a href="#fashion-pria" class="category-item"><p>Fashion Pria</p></a>
+                    <a href="#fashion-wanita" class="category-item"><p>Fashion Wanita</p></a>
+                    <a href="#kesehatan" class="category-item"><p>Kesehatan</p></a>
+                    <a href="#hobi-koleksi" class="category-item"><p>Hobi & Koleksi</p></a>
+                    <a href="#perawatan" class="category-item"><p>Perawatan</p></a>
+                    <a href="#ibu-bayi" class="category-item"><p>Ibu & Bayi</p></a>
+                    <a href="#olahraga" class="category-item"><p>Olahraga</p></a>
+                </div>
+            </section>
+
+            <section class="products">
+                <h2>Rekomendasi</h2>
+                <div class="product-grid">
+                    <!-- Placeholder for product cards -->
+                    <div class="product-card">
+                        <img src="https://th.bing.com/th/id/OIP.elYrjF_Fi6plNa5DfkzAxQHaHa?w=182&h=182&c=7&r=0&o=7&cb=12&pid=1.7&rm=31" alt="Produk 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Pompa oli rx king</p>
+                            <p class="product-price">Rp100.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="data:image/webp;base64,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" alt="Produk 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Produk Segitiga RX king cnc </p>
+                            <p class="product-price">Rp4.000.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="data:image/webp;base64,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" alt="Produk 3" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">jok cb </p>
+                            <p class="product-price">Rp95.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://th.bing.com/th/id/OIP.0vQPA_6-f-RpXnUbHcVH5gHaHa?w=216&h=216&c=7&r=0&o=7&cb=12&pid=1.7&rm=3" alt="Produk 4" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Tangki cb nyeni Edisi Spesial</p>
+                            <p class="product-price">Rp250.000.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+            <section id="elektronik" class="category-section">
+                <h2>Kategori: Elektronik</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/orange/white?text=Elektronik+1" alt="Elektronik 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Laptop Gaming Terbaru</p>
+                            <p class="product-price">Rp15.000.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/000000/white?text=Elektronik+2" alt="Elektronik 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Smartphone Canggih</p>
+                            <p class="product-price">Rp8.000.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="fashion-pria" class="category-section">
+                <h2>Kategori: Fashion Pria</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/orange/white?text=Fashion+Pria+1" alt="Fashion Pria 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Kemeja Batik Modern</p>
+                            <p class="product-price">Rp250.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/000000/white?text=Fashion+Pria+2" alt="Fashion Pria 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Celana Jeans Slim Fit</p>
+                            <p class="product-price">Rp300.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="fashion-wanita" class="category-section">
+                <h2>Kategori: Fashion Wanita</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/pink/white?text=Fashion+Wanita+1" alt="Fashion Wanita 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Gaun Pesta Elegan</p>
+                            <p class="product-price">Rp450.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/purple/white?text=Fashion+Wanita+2" alt="Fashion Wanita 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Tas Tangan Branded</p>
+                            <p class="product-price">Rp700.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kesehatan" class="category-section">
+                <h2>Kategori: Kesehatan</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/green/white?text=Kesehatan+1" alt="Kesehatan 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Suplemen Vitamin C</p>
+                            <p class="product-price">Rp75.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/blue/white?text=Kesehatan+2" alt="Kesehatan 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Masker Medis (Box)</p>
+                            <p class="product-price">Rp50.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hobi-koleksi" class="category-section">
+                <h2>Kategori: Hobi & Koleksi</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/yellow/black?text=Hobi+1" alt="Hobi 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Model Kit Gundam</p>
+                            <p class="product-price">Rp350.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/brown/white?text=Hobi+2" alt="Hobi 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Figur Aksi Koleksi</p>
+                            <p class="product-price">Rp500.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="perawatan" class="category-section">
+                <h2>Kategori: Perawatan</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/teal/white?text=Perawatan+1" alt="Perawatan 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Skincare Wajah Glowing</p>
+                            <p class="product-price">Rp180.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/gray/white?text=Perawatan+2" alt="Perawatan 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Hair Tonic Penumbuh Rambut</p>
+                            <p class="product-price">Rp120.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="ibu-bayi" class="category-section">
+                <h2>Kategori: Ibu & Bayi</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/pink/white?text=Ibu+Bayi+1" alt="Ibu & Bayi 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Popok Bayi Ukuran M</p>
+                            <p class="product-price">Rp85.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/blue/white?text=Ibu+Bayi+2" alt="Ibu & Bayi 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Botol Susu Anti Kolik</p>
+                            <p class="product-price">Rp60.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="olahraga" class="category-section">
+                <h2>Kategori: Olahraga</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/blue/white?text=Olahraga+1" alt="Olahraga 1" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Sepatu Lari Profesional</p>
+                            <p class="product-price">Rp750.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://placehold.co/220x220/red/white?text=Olahraga+2" alt="Olahraga 2" class="product-image">
+                        <div class="product-info">
+                            <p class="product-name">Raket Badminton Carbon</p>
+                            <p class="product-price">Rp400.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Shopee Clone. Dibuat untuk tujuan edukasi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
